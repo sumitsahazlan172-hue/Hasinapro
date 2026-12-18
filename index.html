@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HASINAPRO</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#090909;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#17130b;
+ padding:24px;
+ text-align:center;
+ border-bottom:1px solid #b99742;
+}
+h1{color:#e6c36a;letter-spacing:4px}
+header p{color:#bca66c;font-size:12px}
+.container{padding:18px;max-width:600px;margin:auto}
+.card{
+ background:#191919;
+ border:1px solid #80652c;
+ border-radius:16px;
+ padding:20px;
+ margin:15px 0;
+}
+.gold{color:#e6c36a}
+.balance{font-size:28px;font-weight:bold}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+.item{
+ background:#1c1c1c;
+ border:1px solid #51401f;
+ padding:20px 10px;
+ border-radius:13px;
+ text-align:center;
+}
+.item span{font-size:25px;color:#e6c36a}
+button{
+ background:linear-gradient(90deg,#a77d27,#f0d47d);
+ color:#17120a;
+ border:0;
+ border-radius:9px;
+ padding:12px;
+ font-weight:bold;
+}
+nav{
+ position:fixed;
+ bottom:0;
+ width:100%;
+ display:flex;
+ justify-content:space-around;
+ background:#151515;
+ padding:15px 5px;
+ border-top:1px solid #80652c;
+}
+nav a{color:#e6c36a;text-decoration:none;font-size:12px}
+.content{padding-bottom:75px}
+.small{color:#aaa;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<h1>HASINAPRO</h1>
+<p>PREMIUM DIGITAL PLATFORM</p>
+</header>
+
+<div class="container content">
+<h2>Welcome to HASINAPRO</h2>
+<p class="small">Your digital dashboard</p>
+
+<div class="card">
+<p class="gold">DEMO POINTS BALANCE</p>
+<div class="balance">1,000 Points</div>
+<p class="small">Virtual demo points only. Not real money.</p>
+</div>
+
+<h3 class="gold">Quick Access</h3>
+<div class="grid">
+<div class="item"><span>✦</span><p>Daily Offers</p></div>
+<div class="item"><span>♛</span><p>VIP Plans</p></div>
+<div class="item"><span>◎</span><p>Spin Demo</p></div>
+<div class="item"><span>♧</span><p>My Team</p></div>
+<div class="item"><span>▣</span><p>My Wallet</p></div>
+<div class="item"><span>◉</span><p>My Account</p></div>
+</div>
+
+<div class="card">
+<h3 class="gold">Our Services</h3>
+<p>Explore digital services and products.</p>
+<button onclick="alert('Services coming soon!')">Explore Now</button>
+</div>
+
+<div class="card">
+<h3 class="gold">Customer Support</h3>
+<p>Need help? Contact our support team.</p>
+<button onclick="alert('Support details coming soon!')">Contact Us</button>
+</div>
+
+<p class="small">HASINAPRO Demo Version · No real deposits or withdrawals.</p>
+</div>
+
+<nav>
+<a href="#">⌂<br>Home</a>
+<a href="#">✦<br>Offers</a>
+<a href="#">▣<br>Wallet</a>
+<a href="#">◉<br>Profile</a>
+</nav>
+</body>
+</html>
